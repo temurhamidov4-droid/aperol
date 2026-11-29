@@ -3,18 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Aperol Hotel — Оставьте отзыв</title>
-<meta name="description" content="Оцените ваше пребывание в Aperol Hotel. Выберите карту и оставьте отзыв.">
+<title>Aperol Hotel — номера от 250 000 сум</title>
+<meta name="description" content="Комфортные номера в Ташкенте от 250 000 сум. Позвоните или напишите нам.">
 <meta name="theme-color" content="#f5efe6">
 <link rel="icon" href="logo.png">
 <link rel="apple-touch-icon" href="logo.png">
-<meta property="og:title" content="Aperol Hotel — Оставьте отзыв">
-<meta property="og:description" content="Ваш отзыв помогает нам становиться лучше.">
+<meta property="og:title" content="Aperol Hotel — номера от 250 000 сум">
+<meta property="og:description" content="Комфортные номера для деловых поездок и отдыха вдвоём.">
 <meta property="og:image" content="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
+
 :root{--bg:#f5efe6;--bg2:#eee3d2;--ink:#3b3027;--dark:#2d241e;--mid:#8b7764;--line:#d8c9b6;--soft:#e8dac8;--cream:#fffaf3;--gold:#b99b72;--ease:cubic-bezier(.22,.8,.2,1);}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
 html{scroll-behavior:smooth;}
@@ -27,56 +28,8 @@ body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:radial
 @keyframes drift1{0%,100%{transform:translate(0,0)}50%{transform:translate(120px,90px)}}
 @keyframes drift2{0%,100%{transform:translate(0,0)}50%{transform:translate(-110px,-80px)}}
 
-/* ---------- Tiny decorative details ---------- */
-.micro{position:fixed;z-index:1;pointer-events:none;color:rgba(137,108,76,.35);font-size:9px;letter-spacing:.3em;}
-.micro.m1{top:105px;left:22px;}
-.micro.m2{top:50%;right:18px;writing-mode:vertical-rl;}
-.micro.m3{bottom:100px;left:24px;}
-.micro::before{content:"";display:inline-block;width:18px;height:1px;background:currentColor;vertical-align:middle;margin-right:7px;}
-
 /* ---------- Layout ---------- */
-.wrap{position:relative;z-index:2;max-width:480px;margin:0 auto;padding:22px 24px 150px;}
-
-/* ---------- Language ---------- */
-.lang{display:flex;justify-content:flex-end;gap:2px;font-size:12px;letter-spacing:.12em;font-weight:500;}
-.lang button{background:none;border:0;color:var(--mid);font:inherit;letter-spacing:inherit;padding:8px 9px;cursor:pointer;position:relative;transition:color .3s;}
-.lang button::after{content:"";position:absolute;left:9px;right:9px;bottom:4px;height:1px;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease);}
-.lang button.on{color:var(--ink);}
-.lang button.on::after{transform:scaleX(1);}
-
-/* ---------- Reveal ---------- */
-.rv{opacity:0;transform:translateY(22px);animation:rv 1.1s var(--ease) forwards;animation-delay:calc(var(--i,0)*.11s + .1s);}
-@keyframes rv{to{opacity:1;transform:none;}}
-
-/* ---------- Hero ---------- */
-.hero{text-align:center;padding:12px 0 0;}
-.mark{position:relative;width:132px;height:132px;margin:0 auto 24px;}
-.mark svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg);}
-.mark circle{fill:none;stroke:var(--gold);stroke-width:1;}
-.mark .r1{stroke-dasharray:408;stroke-dashoffset:408;animation:draw 2.4s var(--ease) .3s forwards;}
-.mark .r2{stroke:var(--line);transform-origin:center;animation:breathe 5s ease-in-out infinite;}
-@keyframes draw{to{stroke-dashoffset:0;}}
-@keyframes breathe{0%,100%{transform:scale(1);opacity:1;}50%{transform:scale(1.07);opacity:.4;}}
-
-/* ---------- Logo ---------- */
-.mark .in{position:absolute;inset:16px;border-radius:50%;background:var(--cream);display:grid;place-items:center;overflow:hidden;font:italic 600 46px 'Cormorant Garamond',serif;color:var(--gold);box-shadow:0 14px 35px -16px rgba(95,65,35,.35),inset 0 0 0 1px rgba(184,155,115,.2);}
-.mark img{width:78%;height:78%;object-fit:contain;display:block;}
-
-/* ---------- Typography ---------- */
-.eyebrow{font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--mid);font-weight:500;padding-left:.34em;}
-h1{font:500 clamp(54px,16vw,76px)/.95 'Cormorant Garamond',serif;letter-spacing:-.01em;margin:16px 0 4px;color:var(--dark);}
-h1 em{display:block;font-style:italic;font-weight:500;font-size:.46em;letter-spacing:.02em;color:var(--mid);margin-top:8px;}
-.sub{color:var(--mid);font-size:14.5px;line-height:1.65;max-width:340px;margin:20px auto 0;}
-
-/* ---------- Decorative line ---------- */
-.decor-line{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:25px;}
-.decor-line span{display:block;width:4px;height:4px;border:1px solid var(--gold);transform:rotate(45deg);}
-.decor-line::before,.decor-line::after{content:"";width:34px;height:1px;background:var(--line);}
-
-/* ---------- Offer ---------- */
-.offer{max-width:340px;margin:22px auto 0;font:500 25px/1.25 'Cormorant Garamond',serif;color:var(--dark);}
-.offer span{display:block;}
-.offer strong{display:inline-block;margin-top:14px;padding:10px 22px;border:1px solid var(--gold);border-radius:999px;background:var(--cream);font:600 15px 'Inter',sans-serif;letter-spacing:.02em;}
+.wrap{position:relative;z-index:2;max-width:480px;margin:0 auto;padding:14px 20px 110px;}
 
 /* ---------- Telegram promo ---------- */
 .promo{display:flex;flex-direction:column;align-items:center;text-align:center;margin-top:32px;padding:28px 22px;border-radius:24px;background:var(--dark);color:#fff;text-decoration:none;box-shadow:0 22px 40px -22px rgba(72,48,27,.6);}
@@ -86,18 +39,8 @@ h1 em{display:block;font-style:italic;font-weight:500;font-size:.46em;letter-spa
 .promo .pt{margin-top:8px;font-size:13.5px;line-height:1.6;color:rgba(255,255,255,.72);}
 .promo .btn{margin-top:18px;padding:13px 30px;border-radius:999px;background:var(--cream);color:var(--dark);font-size:13px;font-weight:600;}
 
-/* ---------- Location ---------- */
-.loc{margin-top:14px;padding:30px 22px;text-align:center;background:var(--cream);border:1px solid var(--line);border-radius:24px;}
-.loc .pin svg{width:30px;height:30px;fill:none;stroke:var(--gold);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;}
-.loc .addr{margin-top:10px;font:600 26px/1.2 'Cormorant Garamond',serif;color:var(--dark);}
-.loc .city{margin-top:4px;font-size:13px;color:var(--mid);}
-.loc .lm-title{margin-top:22px;padding-top:20px;border-top:1px solid var(--line);font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--mid);font-weight:500;}
-.loc ul{list-style:none;margin-top:8px;}
-.loc li{padding:7px 0;font-size:14.5px;}
-.loc .route{display:inline-block;margin-top:18px;padding:14px 30px;border-radius:999px;background:var(--dark);color:#fff;text-decoration:none;font-size:13px;font-weight:600;}
-
 /* ---------- Section label ---------- */
-.label{display:flex;align-items:center;gap:14px;margin:46px 0 6px;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--mid);font-weight:500;}
+.label{display:flex;align-items:center;gap:14px;margin:0 0 6px;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--mid);font-weight:500;}
 .label::after{content:"";flex:1;height:1px;background:var(--line);}
 
 /* ---------- Map rows ---------- */
@@ -130,89 +73,117 @@ h1 em{display:block;font-style:italic;font-weight:500;font-size:.46em;letter-spa
 .lk:hover svg,.lk:active svg{transform:translateY(-3px);}
 .lk:hover span::after,.lk:active span::after{transform:scaleX(1);}
 
-/* ---------- Thanks ---------- */
-.thanks{text-align:center;margin-top:56px;font:italic 500 30px/1.2 'Cormorant Garamond',serif;color:var(--dark);}
-.thanks small{display:block;margin-top:14px;font:500 10.5px 'Inter';letter-spacing:.34em;text-transform:uppercase;color:var(--mid);}
+/* ---------- Header ---------- */
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;}
+.brand{display:flex;align-items:center;gap:10px;}
+.brand img{width:46px;height:auto;}
+.brand b{font:600 24px/1 'Cormorant Garamond',serif;color:var(--dark);}
+.brand small{display:block;margin-top:3px;font:500 9px 'Inter',sans-serif;letter-spacing:.36em;text-transform:uppercase;color:var(--mid);}
+.lang{display:flex;gap:2px;}
+.lang button{width:40px;height:40px;display:grid;place-items:center;background:none;border:0;cursor:pointer;opacity:.55;transition:.3s;}
+.lang svg{display:block;width:30px;height:20px;border-radius:4px;box-shadow:0 0 0 1px rgba(59,48,39,.18);}
+.lang button.on{opacity:1;}
+.lang button.on svg{box-shadow:0 0 0 2px var(--bg),0 0 0 3.5px var(--gold);}
 
-/* ---------- Sticky call ---------- */
-.call{position:fixed;z-index:5;left:50%;transform:translateX(-50%);bottom:max(20px,env(safe-area-inset-bottom));display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;background:var(--dark);font-size:13px;font-weight:500;letter-spacing:.04em;padding:16px 26px;border-radius:999px;white-space:nowrap;box-shadow:0 14px 36px -12px rgba(72,48,27,.55);opacity:0;animation:callIn 1s var(--ease) 1.4s forwards;transition:box-shadow .4s;}
-@keyframes callIn{from{opacity:0;transform:translate(-50%,22px);}to{opacity:1;transform:translate(-50%,0);}}
-.call::before{content:"";position:absolute;inset:0;border-radius:inherit;border:1px solid rgba(190,160,120,.8);animation:ring 3.2s ease-out infinite;}
-.call svg{width:16px;height:16px;stroke:#fff;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;}
-@keyframes ring{0%{transform:scale(1);opacity:.5;}100%{transform:scale(1.35,1.9);opacity:0;}}
+/* ---------- Blocks ---------- */
+.screen{padding-top:48px;}
+h1{max-width:360px;margin:0 auto;text-align:center;font:600 30px/1.2 'Cormorant Garamond',serif;color:var(--dark);}
+.price{display:flex;flex-direction:column;align-items:center;margin-top:28px;color:var(--dark);font-family:'Cormorant Garamond',Georgia,serif;}
+.price strong{display:inline-block;white-space:nowrap;font-weight:600;font-size:88px;line-height:1;letter-spacing:-.02em;font-variant-numeric:lining-nums;}
+.price .pre,.price .cur{display:flex;align-items:center;gap:14px;font-size:30px;font-style:italic;color:var(--mid);}
+.price .pre::before,.price .pre::after,.price .cur::before,.price .cur::after{content:"";width:48px;height:1px;background:var(--gold);}
 
-/* ---------- Mobile ---------- */
-@media(max-width:420px){
-  .wrap{padding-left:20px;padding-right:20px;}
-  .mark{width:120px;height:120px;}
-  h1{font-size:62px;}
-  .row b{font-size:26px;}
-  .micro{display:none;}
+.cta{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px;}
+.cta a{display:flex;align-items:center;justify-content:center;gap:9px;min-height:52px;border-radius:999px;border:1px solid var(--dark);text-decoration:none;font-size:14px;font-weight:600;}
+.cta .c1{background:var(--dark);color:#fff;}
+.cta .c2{background:var(--cream);color:var(--dark);}
+.cta svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;}
+
+.ph{position:relative;overflow:hidden;border-radius:16px;background:linear-gradient(145deg,var(--soft),var(--bg2));border:1px solid var(--line);display:grid;place-items:center;}
+.ph span{padding:10px;text-align:center;font-size:12px;color:var(--mid);}
+.ph i{font-style:normal;}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+.collage{display:grid;grid-template-columns:1.35fr 1fr;grid-template-rows:150px 150px 170px;gap:8px;margin-top:14px;}
+.collage .r1{grid-row:span 2;}
+.collage .r4{grid-column:span 2;}
+.map{margin-top:14px;aspect-ratio:4/5;}
+.map img{object-fit:contain;background:var(--cream);}
+.addr{margin-top:16px;text-align:center;font:600 23px/1.2 'Cormorant Garamond',serif;color:var(--dark);}
+.marks{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:12px;}
+.marks li{padding:8px 13px;border:1px solid var(--line);border-radius:999px;background:var(--cream);font-size:12.5px;}
+
+.screen .promo{margin:0 0 40px;}
+.links .num{white-space:nowrap;font-size:13px;}
+.lk{gap:9px;}
+.lk:nth-child(even){padding-left:16px;}
+
+.faq{margin-top:14px;border-top:1px solid var(--line);}
+.faq details{border-bottom:1px solid var(--line);}
+.faq summary{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:19px 4px;cursor:pointer;list-style:none;font:600 20px 'Cormorant Garamond',serif;}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+";font:400 22px 'Inter',sans-serif;color:var(--gold);}
+.faq details[open] summary::after{content:"−";}
+.faq p{padding:0 4px 18px;font-size:13.5px;line-height:1.65;color:var(--mid);}
+
+.dock{position:fixed;z-index:5;left:50%;bottom:0;width:100%;max-width:480px;padding:12px 20px max(14px,env(safe-area-inset-bottom));background:rgba(245,239,230,.94);border-top:1px solid var(--line);transform:translate(-50%,110%);visibility:hidden;transition:transform .35s var(--ease),visibility .35s;}
+.dock.show{transform:translate(-50%,0);visibility:visible;}
+.dock .cta{margin:0;}
+
+@media(max-width:360px){
+  .brand img{width:36px;}
+  .brand b{font-size:20px;}
+  .lang button{width:36px;}
+  .links .num{font-size:12px;}
 }
-
-/* ---------- Reduced motion ---------- */
-@media(prefers-reduced-motion:reduce){
-  *{animation:none!important;transition:none!important;}
-  .rv,.call{opacity:1!important;transform:none!important;}
-  .call{transform:translateX(-50%)!important;}
-  .mark .r1{stroke-dashoffset:0;}
-}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;}}
 </style>
 </head>
 <body>
-
 <div class="light l1"></div>
 <div class="light l2"></div>
 
-<div class="micro m1">APEROL</div>
-<div class="micro m2">HOTEL · TASHKENT</div>
-<div class="micro m3">EST. 2026</div>
-
 <main class="wrap">
 
-  <div class="lang rv" id="lang" style="--i:0">
-    <button data-l="ru">RU</button>
-    <button data-l="uz">UZ</button>
-    <button data-l="en">EN</button>
-  </div>
+  <header class="top">
+    <div class="brand"><img src="data:image/png;base64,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" alt=""><b>Aperol<small>Hotel</small></b></div>
+    <div class="lang" id="lang"><button type="button" data-l="ru" aria-label="Русский"><svg viewBox="0 0 30 20"><path fill="#fff" d="M0 0h30v20H0z"/><path fill="#0039a6" d="M0 6.67h30v6.66H0z"/><path fill="#d52b1e" d="M0 13.33h30V20H0z"/></svg></button><button type="button" data-l="uz" aria-label="O‘zbekcha"><svg viewBox="0 0 30 20"><path fill="#fff" d="M0 0h30v20H0z"/><path fill="#0099b5" d="M0 0h30v6.4H0z"/><path fill="#1eb53a" d="M0 13.6h30V20H0z"/><path fill="#ce1126" d="M0 6.4h30V7H0zM0 13h30v.6H0z"/><circle cx="4.4" cy="3.2" r="2.2" fill="#fff"/><circle cx="5.3" cy="3.2" r="2.2" fill="#0099b5"/><g fill="#fff"><circle cx="12" cy="2.2" r=".55"/><circle cx="14" cy="2.2" r=".55"/><circle cx="16" cy="2.2" r=".55"/><circle cx="10" cy="4.1" r=".55"/><circle cx="12" cy="4.1" r=".55"/><circle cx="14" cy="4.1" r=".55"/><circle cx="16" cy="4.1" r=".55"/><circle cx="8" cy="6" r=".55"/><circle cx="10" cy="6" r=".55"/><circle cx="12" cy="6" r=".55"/><circle cx="14" cy="6" r=".55"/><circle cx="16" cy="6" r=".55"/></g></svg></button><button type="button" data-l="en" aria-label="English"><svg viewBox="0 0 60 40" preserveAspectRatio="none"><path fill="#012169" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="8" d="M0 0l60 40M60 0L0 40"/><path stroke="#c8102e" stroke-width="3" d="M0 0l60 40M60 0L0 40"/><path stroke="#fff" stroke-width="13" d="M30 0v40M0 20h60"/><path stroke="#c8102e" stroke-width="8" d="M30 0v40M0 20h60"/></svg></button></div>
+  </header>
 
-  <section class="hero">
-    <div class="mark rv" style="--i:1">
-      <svg viewBox="0 0 132 132">
-        <circle class="r2" cx="66" cy="66" r="64.5"/>
-        <circle class="r1" cx="66" cy="66" r="65"/>
-      </svg>
-      <!-- ТВОЙ LOGO.PNG -->
-      <div class="in">
-        <img src="logo.png" alt="Aperol Hotel" onerror="this.parentNode.textContent='A'">
-      </div>
+  <section class="screen">
+    <h1 data-t="offer">Комфортные номера для деловых поездок и отдыха вдвоём</h1>
+    <div class="price">
+      <span class="pre" data-t="pre">от</span>
+      <strong id="price" data-t="num">250 000</strong>
+      <span class="cur" data-t="cur">сум</span>
     </div>
-
-    <div class="eyebrow rv" style="--i:2" data-t="eyebrow">Добро пожаловать</div>
-
-    <h1 class="rv" style="--i:3">Aperol<em>Hotel</em></h1>
-
-    <p class="offer rv" style="--i:4">
-      <span data-t="offer">Комфортные номера для деловых поездок и отдыха вдвоём</span>
-      <strong data-t="price">от 250 000 сум</strong>
-    </p>
-
-    <div class="decor-line rv" style="--i:4.5"><span></span></div>
+    <div class="cta">
+      <a class="c1" href="tel:+998908292022"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg><span data-t="call">Позвонить</span></a>
+      <a class="c2" href="https://t.me/+998908292022" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21.5 3 2.5 10.6l6.1 2.3 2.3 6.9 3.4-4.2 5 3.7L21.5 3ZM8.6 12.9l9.6-6.4"/></svg><span data-t="write">Написать</span></a>
+    </div>
   </section>
 
-  <a class="promo rv" style="--i:5" href="https://t.me/aperolhotel" target="_blank" rel="noopener">
+  <section class="screen">
+    <div class="label" data-t="rooms">Наши номера</div>
+    <div class="collage"><figure class="ph r1"><span><i data-t="photo">Фото номера</i> 1</span><img src="room1.jpg" alt="" onerror="this.remove()"></figure><figure class="ph r2"><span><i data-t="photo">Фото номера</i> 2</span><img src="room2.jpg" alt="" onerror="this.remove()"></figure><figure class="ph r3"><span><i data-t="photo">Фото номера</i> 3</span><img src="room3.jpg" alt="" onerror="this.remove()"></figure><figure class="ph r4"><span><i data-t="photo">Фото номера</i> 4</span><img src="room4.jpg" alt="" onerror="this.remove()"></figure></div>
+    <div class="cta">
+      <a class="c1" href="tel:+998908292022"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg><span data-t="call">Позвонить</span></a>
+      <a class="c2" href="https://t.me/+998908292022" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21.5 3 2.5 10.6l6.1 2.3 2.3 6.9 3.4-4.2 5 3.7L21.5 3ZM8.6 12.9l9.6-6.4"/></svg><span data-t="write">Написать</span></a>
+    </div>
+  </section>
+
+  <section class="screen">
+  <a class="promo" href="https://t.me/aperolhotel" target="_blank" rel="noopener">
     <span class="ic"><svg viewBox="0 0 24 24"><path d="M21.5 3 2.5 10.6l6.1 2.3 2.3 6.9 3.4-4.2 5 3.7L21.5 3ZM8.6 12.9l9.6-6.4"/></svg></span>
     <b data-t="promo_title">Получайте скидки</b>
     <span class="pt" data-t="promo_text">Подпишитесь на наш Telegram-канал</span>
     <span class="btn" data-t="promo_btn">Подписаться</span>
   </a>
 
-  <div class="label rv" style="--i:6" data-t="step2">Связаться с нами</div>
-
-  <section class="links rv" style="--i:7">
+    <div class="label" data-t="step2">Связаться с нами</div>
+  <section class="links">
     <a class="lk" href="tel:+998908292022">
       <svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
-      <span data-t="c_call">Ресепшен</span>
+      <span class="num">+998 90 829 20 22</span>
     </a>
     <a class="lk" href="https://t.me/aperolhotel" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24"><path d="M21.5 3 2.5 10.6l6.1 2.3 2.3 6.9 3.4-4.2 5 3.7L21.5 3ZM8.6 12.9l9.6-6.4"/></svg>
@@ -228,11 +199,35 @@ h1 em{display:block;font-style:italic;font-weight:500;font-size:.46em;letter-spa
     </a>
   </section>
 
-  <div class="label rv" style="--i:8" data-t="step1">Выберите карту</div>
+    <div class="cta">
+      <a class="c1" href="tel:+998908292022"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg><span data-t="call">Позвонить</span></a>
+      <a class="c2" href="https://t.me/+998908292022" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21.5 3 2.5 10.6l6.1 2.3 2.3 6.9 3.4-4.2 5 3.7L21.5 3ZM8.6 12.9l9.6-6.4"/></svg><span data-t="write">Написать</span></a>
+    </div>
+  </section>
 
-  <p class="sub rv" style="--i:8" data-t="sub">Расскажите о вашем отдыхе. Ваш отзыв помогает нам становиться лучше, а другим гостям — выбирать нас.</p>
+  <section class="screen">
+    <div class="label" data-t="step3">Наша локация</div>
+    <figure class="ph map"><span data-t="mapph">Здесь будет карта с ориентирами</span><img src="map.jpg" alt="Aperol Hotel: карта с ориентирами" onerror="this.remove()"></figure>
+    <p class="addr" data-t="address">Сарыкульская улица, дом 9Г</p>
+    <ul class="marks"><li data-t="lm1">Американская школа</li><li data-t="lm2">Железнодорожный институт</li><li data-t="lm3">Северный вокзал</li></ul>
+    <div class="cta">
+      <a class="c1" href="tel:+998908292022"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg><span data-t="call">Позвонить</span></a>
+      <a class="c2" href="https://t.me/+998908292022" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21.5 3 2.5 10.6l6.1 2.3 2.3 6.9 3.4-4.2 5 3.7L21.5 3ZM8.6 12.9l9.6-6.4"/></svg><span data-t="write">Написать</span></a>
+    </div>
+  </section>
 
-  <section class="rows rv" style="--i:9">
+  <section class="screen">
+    <div class="label" data-t="faq">Частые вопросы</div>
+    <div class="faq"><details><summary><span data-t="q1">Вопрос 1</span></summary><p data-t="a1">Ответ скоро появится.</p></details><details><summary><span data-t="q2">Вопрос 2</span></summary><p data-t="a2">Ответ скоро появится.</p></details><details><summary><span data-t="q3">Вопрос 3</span></summary><p data-t="a3">Ответ скоро появится.</p></details></div>
+    <div class="cta">
+      <a class="c1" href="tel:+998908292022"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg><span data-t="call">Позвонить</span></a>
+      <a class="c2" href="https://t.me/+998908292022" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21.5 3 2.5 10.6l6.1 2.3 2.3 6.9 3.4-4.2 5 3.7L21.5 3ZM8.6 12.9l9.6-6.4"/></svg><span data-t="write">Написать</span></a>
+    </div>
+  </section>
+
+  <section class="screen">
+    <div class="label" data-t="reviews">Оставить отзыв</div>
+  <section class="rows">
     <a class="row" href="https://yandex.uz/maps/-/CXWRUVnD" target="_blank" rel="noopener">
       <span class="n">01</span>
       <span class="t"><b>Яндекс Карты</b><small data-t="small">Оставить отзыв</small></span>
@@ -250,146 +245,144 @@ h1 em{display:block;font-style:italic;font-weight:500;font-size:.46em;letter-spa
     </a>
   </section>
 
-  <p class="hint rv" style="--i:10" data-t="hint">Откроется страница отеля на карте — нажмите «Оставить отзыв» и поставьте оценку.</p>
-
-  <div class="label rv" style="--i:11" data-t="step3">Наша локация</div>
-
-  <section class="loc rv" style="--i:12">
-    <div class="pin"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
-    <p class="addr" data-t="address">Сарыкульская улица, дом 9Г</p>
-    <p class="city" data-t="city">Ташкент</p>
-    <p class="lm-title" data-t="landmarks">Ориентиры</p>
-    <ul>
-      <li data-t="lm1">Американская школа</li>
-      <li data-t="lm2">Железнодорожный институт</li>
-      <li data-t="lm3">Северный вокзал</li>
-    </ul>
-    <a class="route" href="https://yandex.uz/maps/-/CXWRUVnD" target="_blank" rel="noopener" data-t="route">Открыть на карте</a>
+    <div class="cta">
+      <a class="c1" href="tel:+998908292022"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg><span data-t="call">Позвонить</span></a>
+      <a class="c2" href="https://t.me/+998908292022" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21.5 3 2.5 10.6l6.1 2.3 2.3 6.9 3.4-4.2 5 3.7L21.5 3ZM8.6 12.9l9.6-6.4"/></svg><span data-t="write">Написать</span></a>
+    </div>
   </section>
-
-  <p class="thanks rv" style="--i:13">
-    <span data-t="thanks">Спасибо, что выбрали нас</span>
-    <small>Aperol Hotel</small>
-  </p>
 
 </main>
 
-<a class="call" href="tel:+998908292022">
-  <svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
-  <span data-t="call">Позвонить на ресепшен</span>
-</a>
-
+<div class="dock" id="dock"><div class="cta">
+      <a class="c1" href="tel:+998908292022"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg><span data-t="call">Позвонить</span></a>
+      <a class="c2" href="https://t.me/+998908292022" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21.5 3 2.5 10.6l6.1 2.3 2.3 6.9 3.4-4.2 5 3.7L21.5 3ZM8.6 12.9l9.6-6.4"/></svg><span data-t="write">Написать</span></a>
+    </div></div>
 <script>
 const T={
-ru:{
-offer:"Комфортные номера для деловых поездок и отдыха вдвоём",
-price:"от 250 000 сум",
-promo_title:"Получайте скидки",
-promo_text:"Подпишитесь на наш Telegram-канал",
-promo_btn:"Подписаться",
-step3:"Наша локация",
-address:"Сарыкульская улица, дом 9Г",
-city:"Ташкент",
-landmarks:"Ориентиры",
-lm1:"Американская школа",
-lm2:"Железнодорожный институт",
-lm3:"Северный вокзал",
-route:"Открыть на карте",
-eyebrow:"Добро пожаловать",
-sub:"Расскажите о вашем отдыхе. Ваш отзыв помогает нам становиться лучше, а другим гостям — выбирать нас.",
-step1:"Выберите карту",
-small:"Оставить отзыв",
-hint:"Откроется страница отеля на карте — нажмите «Оставить отзыв» и поставьте оценку.",
-step2:"Связаться с нами",
-c_call:"Ресепшен",
-c_site:"Сайт",
-thanks:"Спасибо, что выбрали нас",
-call:"Позвонить на ресепшен"
-},
-uz:{
-offer:"Xizmat safari va ikki kishilik dam olish uchun qulay xonalar",
-price:"250 000 so‘mdan",
-promo_title:"Chegirmalarga ega bo‘ling",
-promo_text:"Telegram kanalimizga obuna bo‘ling",
-promo_btn:"Obuna bo‘lish",
-step3:"Bizning manzil",
-address:"Sariko‘l ko‘chasi, 9G-uy",
-city:"Toshkent",
-landmarks:"Mo‘ljallar",
-lm1:"Amerika maktabi",
-lm2:"Temir yo‘l instituti",
-lm3:"Shimoliy vokzal",
-route:"Xaritada ochish",
-eyebrow:"Xush kelibsiz",
-sub:"Dam olishingiz haqida aytib bering. Sizning fikringiz bizni yaxshilaydi, boshqa mehmonlarga esa tanlashga yordam beradi.",
-step1:"Xaritani tanlang",
-small:"Fikr qoldirish",
-hint:"Mehmonxona sahifasi xaritada ochiladi — «Sharh qoldirish» tugmasini bosing va baho bering.",
-step2:"Biz bilan bog‘lanish",
-c_call:"Qabul",
-c_site:"Sayt",
-thanks:"Bizni tanlaganingiz uchun rahmat",
-call:"Qabulga qo‘ng‘iroq qilish"
-},
-en:{
-offer:"Comfortable rooms for business trips and getaways for two",
-price:"from 250,000 UZS",
-promo_title:"Get discounts",
-promo_text:"Subscribe to our Telegram channel",
-promo_btn:"Subscribe",
-step3:"Our location",
-address:"9G Sarykulskaya Street",
-city:"Tashkent",
-landmarks:"Landmarks",
-lm1:"American School",
-lm2:"Railway Institute",
-lm3:"North Railway Station",
-route:"Open in maps",
-eyebrow:"Welcome",
-sub:"Tell us about your stay. Your review helps us improve and helps other guests choose us.",
-step1:"Choose a map",
-small:"Leave a review",
-hint:"The hotel page will open on the map — tap “Write a review” and rate your stay.",
-step2:"Get in touch",
-c_call:"Reception",
-c_site:"Website",
-thanks:"Thank you for choosing us",
-call:"Call reception"
-}
+ "ru": {
+  "offer": "Комфортные номера для деловых поездок и отдыха вдвоём",
+  "pre": "от",
+  "num": "250 000",
+  "cur": "сум",
+  "call": "Позвонить",
+  "write": "Написать",
+  "rooms": "Наши номера",
+  "photo": "Фото номера",
+  "promo_title": "Получайте скидки",
+  "promo_text": "Подпишитесь на наш Telegram-канал",
+  "promo_btn": "Подписаться",
+  "step2": "Связаться с нами",
+  "c_site": "Сайт",
+  "step3": "Наша локация",
+  "mapph": "Здесь будет карта с ориентирами",
+  "address": "Сарыкульская улица, дом 9Г",
+  "lm1": "Американская школа",
+  "lm2": "Железнодорожный институт",
+  "lm3": "Северный вокзал",
+  "faq": "Частые вопросы",
+  "q1": "Вопрос 1",
+  "q2": "Вопрос 2",
+  "q3": "Вопрос 3",
+  "a1": "Ответ скоро появится.",
+  "a2": "Ответ скоро появится.",
+  "a3": "Ответ скоро появится.",
+  "reviews": "Оставить отзыв",
+  "small": "Оставить отзыв"
+ },
+ "uz": {
+  "offer": "Xizmat safari va ikki kishilik dam olish uchun qulay xonalar",
+  "pre": "narxi",
+  "num": "250 000",
+  "cur": "so‘mdan",
+  "call": "Qo‘ng‘iroq",
+  "write": "Yozish",
+  "rooms": "Xonalarimiz",
+  "photo": "Xona surati",
+  "promo_title": "Chegirmalarga ega bo‘ling",
+  "promo_text": "Telegram kanalimizga obuna bo‘ling",
+  "promo_btn": "Obuna bo‘lish",
+  "step2": "Biz bilan bog‘lanish",
+  "c_site": "Sayt",
+  "step3": "Bizning manzil",
+  "mapph": "Bu yerda mo‘ljalli xarita bo‘ladi",
+  "address": "Sariko‘l ko‘chasi, 9G-uy",
+  "lm1": "Amerika maktabi",
+  "lm2": "Temir yo‘l instituti",
+  "lm3": "Shimoliy vokzal",
+  "faq": "Ko‘p so‘raladigan savollar",
+  "q1": "1-savol",
+  "q2": "2-savol",
+  "q3": "3-savol",
+  "a1": "Javob tez orada qo‘shiladi.",
+  "a2": "Javob tez orada qo‘shiladi.",
+  "a3": "Javob tez orada qo‘shiladi.",
+  "reviews": "Fikr qoldirish",
+  "small": "Fikr qoldirish"
+ },
+ "en": {
+  "offer": "Comfortable rooms for business trips and getaways for two",
+  "pre": "from",
+  "num": "250,000",
+  "cur": "UZS",
+  "call": "Call",
+  "write": "Message",
+  "rooms": "Our rooms",
+  "photo": "Room photo",
+  "promo_title": "Get discounts",
+  "promo_text": "Subscribe to our Telegram channel",
+  "promo_btn": "Subscribe",
+  "step2": "Get in touch",
+  "c_site": "Website",
+  "step3": "Our location",
+  "mapph": "Map with landmarks goes here",
+  "address": "9G Sarykulskaya Street",
+  "lm1": "American School",
+  "lm2": "Railway Institute",
+  "lm3": "North Railway Station",
+  "faq": "Common questions",
+  "q1": "Question 1",
+  "q2": "Question 2",
+  "q3": "Question 3",
+  "a1": "Answer coming soon.",
+  "a2": "Answer coming soon.",
+  "a3": "Answer coming soon.",
+  "reviews": "Leave a review",
+  "small": "Leave a review"
+ }
 };
-
+const price=document.getElementById('price');
+function fitPrice(){
+  price.style.fontSize='100px';
+  price.style.fontSize=(100*price.parentNode.clientWidth/price.offsetWidth*.99)+'px';
+}
 function setLang(l){
-  const d=T[l]||T.ru;
+  if(!T[l])l='ru';
   document.documentElement.lang=l;
-  document.querySelectorAll('[data-t]').forEach(el=>{el.textContent=d[el.dataset.t];});
-  document.querySelectorAll('#lang button').forEach(b=>{b.classList.toggle('on',b.dataset.l===l);});
+  document.querySelectorAll('[data-t]').forEach(el=>{el.textContent=T[l][el.dataset.t];});
+  document.querySelectorAll('#lang button').forEach(b=>{b.classList.toggle('on',b.dataset.l===l);b.setAttribute('aria-pressed',b.dataset.l===l);});
+  fitPrice();
   try{localStorage.setItem('ap_lang',l);}catch(e){}
 }
-
 document.getElementById('lang').addEventListener('click',e=>{
   const b=e.target.closest('button');
-  if(b){setLang(b.dataset.l);}
+  if(b)setLang(b.dataset.l);
 });
-
 let init=null;
 try{init=localStorage.getItem('ap_lang');}catch(e){}
-if(!init){
-  const n=(navigator.language||'ru').slice(0,2);
-  init=T[n]?n:'ru';
-}
-setLang(init);
+setLang(init||(navigator.language||'ru').slice(0,2));
+addEventListener('resize',fitPrice);
+if(document.fonts){document.fonts.ready.then(fitPrice);document.fonts.addEventListener('loadingdone',fitPrice);}
 
-/* ---------- Gentle parallax ---------- */
-(function(){
-  if(matchMedia('(prefers-reduced-motion:reduce)').matches){return;}
-  const a=document.querySelector('.l1');
-  const b=document.querySelector('.l2');
-  addEventListener('scroll',()=>{
-    const y=scrollY;
-    a.style.marginTop=(y*.12)+'px';
-    b.style.marginBottom=(y*.12)+'px';
-  },{passive:true});
-})();
+/* нижняя панель видна, только когда на экране нет других кнопок */
+const dock=document.getElementById('dock');
+function updateDock(){
+  const seen=[...document.querySelectorAll('main .cta')].some(c=>{const r=c.getBoundingClientRect();return r.top<innerHeight-20&&r.bottom>20;});
+  dock.classList.toggle('show',!seen);
+}
+addEventListener('scroll',updateDock,{passive:true});
+addEventListener('resize',updateDock);
+document.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',updateDock));
+updateDock();
 </script>
 </body>
 </html>
